@@ -1,3 +1,4 @@
+
 def opperation(op):
     return op in ("+","-","*","/")
 def calculator(num1, num2, op):
