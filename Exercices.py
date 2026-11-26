@@ -84,5 +84,3 @@ while True:
     elif x == y:
         print("You find the exact secret number!!")
         break
-
-print("End of the game!")
